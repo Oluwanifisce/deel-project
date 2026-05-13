@@ -194,27 +194,39 @@ transition: filter 0.3s ease, opacity 0.3s ease;
   100%{transform: translateX(-50%);}
 } */
 
-.deel-grids-card {
+
+
+.deel-gridx-card {
     position: relative;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
-    height: 100%;
 }
 
- .deel-grids-card:hover {
+.deel-gridx-card:hover {
     box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-.deel-grids-card:hover i{
-  opacity: 1 !important;
-} 
 
+.deel-gridx-arrow {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    font-size: 16px;
+    color: #000;
+}
 
-
-/* .deel-grids-card:hover .deel-grids-arrow{
-    opacity: 1 !important;
+.deel-gridx-card:hover .deel-gridx-arrow {
+    opacity: 1;
     transform: translateX(5px);
-}  */
-
+}
+@media (max-width: 767.98px) {
+    .deel-gridx-arrow {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    
+}
 .speed-nav .nav-link {
     border: none;
     background: transparent;
